@@ -1,7 +1,7 @@
 Welcome to the HealthGuard wiki!
 
 The project structure currently is/will be:
-
+```
 js/
 ├── activity/
 │   ├── component.js
@@ -26,4 +26,4 @@ js/
 └── components/
     ├── footer.js
     └── progressBar.js
-
+```
